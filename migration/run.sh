@@ -25,9 +25,13 @@ if [[ "$source_host" == "$target_host" ]]; then
   echo "ERROR: source and target hosts must be different" >&2
   exit 4
 fi
-if [[ "$target_host" != *"icy-leaf-47041573"* ]]; then
-  echo "ERROR: target host is not the approved new Ash Sports Neon project" >&2
+if [[ "$source_host" != "ep-shy-queen-a5pef199-pooler.us-east-2.aws.neon.tech" ]]; then
+  echo "ERROR: source host is not the existing Ash Sports database" >&2
   exit 5
+fi
+if [[ "$target_host" != "ep-young-river-bh8ubuxx-pooler.c-10.eu-central-1.aws.neon.tech" ]]; then
+  echo "ERROR: target host is not the new Ash Sports production branch" >&2
+  exit 7
 fi
 
 echo "Checking source table inventory..."
