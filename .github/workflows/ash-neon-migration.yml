@@ -1,0 +1,32 @@
+name: Ash Sports Neon migration
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  migrate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - name: Check out migration branch
+        uses: actions/checkout@v4
+        with:
+          ref: ash-neon-backend
+
+      - name: Build guarded PostgreSQL migration image
+        run: docker build -t ash-sports-neon-migration ./migration
+
+      - name: Stream old Neon database into new Neon database
+        env:
+          SOURCE_DATABASE_URL: ${{ secrets.SOURCE_DATABASE_URL }}
+          TARGET_DATABASE_URL: ${{ secrets.TARGET_DATABASE_URL }}
+        run: |
+          test -n "$SOURCE_DATABASE_URL" || (echo "Missing SOURCE_DATABASE_URL repository secret" && exit 1)
+          test -n "$TARGET_DATABASE_URL" || (echo "Missing TARGET_DATABASE_URL repository secret" && exit 1)
+          docker run --rm \
+            -e SOURCE_DATABASE_URL \
+            -e TARGET_DATABASE_URL \
+            ash-sports-neon-migration
