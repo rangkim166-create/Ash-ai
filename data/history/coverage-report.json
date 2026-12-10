@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-09T18:04:01.162902+00:00",
+  "generated_at_utc": "2026-12-10T19:55:25.713296+00:00",
   "completeness": "best_effort_not_exhaustive",
   "summary": {
-    "total_matches": 1800931,
+    "total_matches": 1800940,
     "by_sport": [
       {
         "sport": "basketball",
@@ -10,7 +10,7 @@
       },
       {
         "sport": "football",
-        "matches": 1395889
+        "matches": 1395898
       },
       {
         "sport": "tennis",
@@ -144,7 +144,7 @@
         "matched_competitions": [
           "spain"
         ],
-        "matches_found": 26562
+        "matches_found": 26561
       },
       {
         "target": "Italian Serie A",
@@ -286,7 +286,7 @@
     {
       "sport": "football",
       "competition": "spain",
-      "matches": 26562,
+      "matches": 26561,
       "first_date": "1929-02-10",
       "last_date": "2025-09-21"
     },
@@ -4534,12 +4534,12 @@
     {
       "sport": "football",
       "year": "2024",
-      "matches": 41111
+      "matches": 41121
     },
     {
       "sport": "football",
       "year": "2025",
-      "matches": 30676
+      "matches": 30675
     },
     {
       "sport": "football",
@@ -4883,12 +4883,12 @@
     }
   ],
   "pipeline_metadata": {
-    "built_at_utc": "2026-12-09T18:02:58.602839+00:00",
-    "total_matches": "416052",
-    "counts_by_sport": "{\"football\": 54481, \"tennis\": 361571}",
+    "built_at_utc": "2026-12-10T19:54:22.131297+00:00",
+    "total_matches": "416062",
+    "counts_by_sport": "{\"football\": 54491, \"tennis\": 361571}",
     "warning": "Coverage depends on upstream datasets; not all global matches or historical odds are included.",
-    "global_football_matches_imported": "1296462",
-    "global_football_duplicates_or_penalties_skipped": "7062",
+    "global_football_matches_imported": "1296461",
+    "global_football_duplicates_or_penalties_skipped": "7063",
     "global_football_invalid_rows": "5977",
     "world_archive_imported": "42161",
     "saudi_matches_imported": "2785",

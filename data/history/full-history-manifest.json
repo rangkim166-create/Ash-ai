@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-09T18:00:15Z",
+  "generated_at_utc": "2026-12-10T19:51:42Z",
   "coverage_note": "Best-effort public historical results, not every match ever played. Missing upstream seasons are expected. NBA source is team game logs; tennis mirror retains the original non-commercial CC BY-NC-SA terms. Results are not historical betting odds.",
   "sources": [
     {
@@ -2477,7 +2477,7 @@
     {
       "url": "https://raw.githubusercontent.com/openfootball/football.json/master/2024-25/es.1.json",
       "path": "data/history/raw/football/spain-la-liga/2024-25.json",
-      "bytes": 108296,
+      "bytes": 109274,
       "status": "ok"
     },
     {
@@ -3828,6 +3828,6 @@
   "summary": {
     "downloaded": 329,
     "unavailable": 308,
-    "downloaded_bytes": 319934307
+    "downloaded_bytes": 319935285
   }
 }
