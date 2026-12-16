@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-14T21:11:07.899312+00:00",
+  "generated_at_utc": "2026-12-16T00:36:12.703433+00:00",
   "completeness": "best_effort_not_exhaustive",
   "summary": {
-    "total_matches": 1804463,
+    "total_matches": 1811878,
     "by_sport": [
       {
         "sport": "basketball",
@@ -10,7 +10,7 @@
       },
       {
         "sport": "football",
-        "matches": 1399421
+        "matches": 1406836
       },
       {
         "sport": "tennis",
@@ -40,7 +40,7 @@
           "egypt",
           "Egypt"
         ],
-        "matches_found": 6889
+        "matches_found": 12594
       },
       {
         "target": "Moroccan Botola",
@@ -106,7 +106,7 @@
           "English Premier League 2022/23",
           "English Premier League 2023/24"
         ],
-        "matches_found": 54443
+        "matches_found": 54402
       },
       {
         "target": "English Championship",
@@ -237,7 +237,7 @@
     {
       "sport": "football",
       "competition": "england",
-      "matches": 48313,
+      "matches": 48272,
       "first_date": "1888-09-08",
       "last_date": "2025-09-21"
     },
@@ -474,6 +474,13 @@
     },
     {
       "sport": "football",
+      "competition": "Nigeria",
+      "matches": 8584,
+      "first_date": "Fri Apr 4",
+      "last_date": "Wed Sep 28"
+    },
+    {
+      "sport": "football",
       "competition": "morocco",
       "matches": 8549,
       "first_date": "1988-10-01",
@@ -607,13 +614,6 @@
     },
     {
       "sport": "football",
-      "competition": "Nigeria",
-      "matches": 6833,
-      "first_date": "Fri Aug 22 2025",
-      "last_date": "Wed Oct 8 2025"
-    },
-    {
-      "sport": "football",
       "competition": "korea-republic",
       "matches": 6803,
       "first_date": "1991-03-30",
@@ -667,6 +667,13 @@
       "matches": 6219,
       "first_date": "2000-07-29",
       "last_date": "2025-09-22"
+    },
+    {
+      "sport": "football",
+      "competition": "Egypt",
+      "matches": 6194,
+      "first_date": "Fri Apr 10",
+      "last_date": "Wed Sep 4"
     },
     {
       "sport": "football",
@@ -3266,13 +3273,6 @@
       "last_date": "20040823"
     },
     {
-      "sport": "football",
-      "competition": "Egypt",
-      "matches": 489,
-      "first_date": "Fri Apr 11",
-      "last_date": "Wed Sep 27"
-    },
-    {
       "sport": "tennis",
       "competition": "Athens",
       "matches": 489,
@@ -4514,7 +4514,7 @@
     {
       "sport": "football",
       "year": "2020",
-      "matches": 29645
+      "matches": 29604
     },
     {
       "sport": "football",
@@ -4549,37 +4549,37 @@
     {
       "sport": "football",
       "year": "Fri ",
-      "matches": 4153
+      "matches": 5359
     },
     {
       "sport": "football",
       "year": "Mon ",
-      "matches": 1035
+      "matches": 1801
     },
     {
       "sport": "football",
       "year": "Sat ",
-      "matches": 14425
+      "matches": 15665
     },
     {
       "sport": "football",
       "year": "Sun ",
-      "matches": 11051
+      "matches": 12505
     },
     {
       "sport": "football",
       "year": "Thu ",
-      "matches": 1936
+      "matches": 2877
     },
     {
       "sport": "football",
       "year": "Tue ",
-      "matches": 1734
+      "matches": 2434
     },
     {
       "sport": "football",
       "year": "Wed ",
-      "matches": 5163
+      "matches": 6312
     },
     {
       "sport": "football",
@@ -4883,14 +4883,14 @@
     }
   ],
   "pipeline_metadata": {
-    "built_at_utc": "2026-12-14T21:09:45.167271+00:00",
+    "built_at_utc": "2026-12-16T00:34:23.913227+00:00",
     "total_matches": "416062",
     "counts_by_sport": "{\"football\": 54491, \"tennis\": 361571}",
     "warning": "Coverage depends on upstream datasets; not all global matches or historical odds are included.",
-    "global_football_matches_imported": "1296461",
-    "global_football_duplicates_or_penalties_skipped": "7063",
+    "global_football_matches_imported": "1296420",
+    "global_football_duplicates_or_penalties_skipped": "7104",
     "global_football_invalid_rows": "5977",
-    "world_archive_imported": "45684",
+    "world_archive_imported": "53140",
     "saudi_matches_imported": "2785",
     "saudi_duplicates_skipped": "24",
     "basketball_parquet_imported": "43471",
