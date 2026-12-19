@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-18T10:43:19.652658+00:00",
+  "generated_at_utc": "2026-12-19T10:14:31.992716+00:00",
   "completeness": "best_effort_not_exhaustive",
   "summary": {
     "total_matches": 1811878,
@@ -4883,7 +4883,7 @@
     }
   ],
   "pipeline_metadata": {
-    "built_at_utc": "2026-12-18T10:42:14.894113+00:00",
+    "built_at_utc": "2026-12-19T10:13:09.411215+00:00",
     "total_matches": "416062",
     "counts_by_sport": "{\"football\": 54491, \"tennis\": 361571}",
     "warning": "Coverage depends on upstream datasets; not all global matches or historical odds are included.",
