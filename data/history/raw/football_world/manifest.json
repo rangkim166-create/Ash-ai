@@ -1,9 +1,9 @@
 {
-  "generated_at_utc": "2026-12-23T11:36:34Z",
+  "generated_at_utc": "2026-12-24T11:41:23Z",
   "source": "https://codeload.github.com/openfootball/world/zip/refs/heads/master",
   "archive": "data/history/raw/football_world/openfootball-world.zip",
-  "archive_bytes": 604005,
-  "text_files_extracted": 215,
+  "archive_bytes": 629864,
+  "text_files_extracted": 230,
   "regional_targets": [
     "Egypt",
     "Morocco",

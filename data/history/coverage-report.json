@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-23T11:41:42.061372+00:00",
+  "generated_at_utc": "2026-12-24T11:45:51.767477+00:00",
   "completeness": "best_effort_not_exhaustive",
   "summary": {
-    "total_matches": 1811878,
+    "total_matches": 1814821,
     "by_sport": [
       {
         "sport": "basketball",
@@ -10,7 +10,7 @@
       },
       {
         "sport": "football",
-        "matches": 1406836
+        "matches": 1409779
       },
       {
         "sport": "tennis",
@@ -58,7 +58,7 @@
           "algeria",
           "Algeria"
         ],
-        "matches_found": 6791
+        "matches_found": 9734
       },
       {
         "target": "Qatar Stars League",
@@ -1192,6 +1192,13 @@
       "matches": 3362,
       "first_date": "2007-02-24",
       "last_date": "2025-06-01"
+    },
+    {
+      "sport": "football",
+      "competition": "Algeria",
+      "matches": 3343,
+      "first_date": "Fri Apr 19",
+      "last_date": "Wed Sep 4 1974"
     },
     {
       "sport": "basketball",
@@ -3567,13 +3574,6 @@
       "last_date": "19820802"
     },
     {
-      "sport": "football",
-      "competition": "Algeria",
-      "matches": 400,
-      "first_date": "Fri Apr 19",
-      "last_date": "Wed Sep 27"
-    },
-    {
       "sport": "tennis",
       "competition": "Stratton Mountain",
       "matches": 400,
@@ -4549,37 +4549,37 @@
     {
       "sport": "football",
       "year": "Fri ",
-      "matches": 5359
+      "matches": 5925
     },
     {
       "sport": "football",
       "year": "Mon ",
-      "matches": 1801
+      "matches": 1854
     },
     {
       "sport": "football",
       "year": "Sat ",
-      "matches": 15665
+      "matches": 15699
     },
     {
       "sport": "football",
       "year": "Sun ",
-      "matches": 12505
+      "matches": 14712
     },
     {
       "sport": "football",
       "year": "Thu ",
-      "matches": 2877
+      "matches": 2920
     },
     {
       "sport": "football",
       "year": "Tue ",
-      "matches": 2434
+      "matches": 2442
     },
     {
       "sport": "football",
       "year": "Wed ",
-      "matches": 6312
+      "matches": 6344
     },
     {
       "sport": "football",
@@ -4883,14 +4883,14 @@
     }
   ],
   "pipeline_metadata": {
-    "built_at_utc": "2026-12-23T11:40:11.066675+00:00",
+    "built_at_utc": "2026-12-24T11:44:32.776497+00:00",
     "total_matches": "416062",
     "counts_by_sport": "{\"football\": 54491, \"tennis\": 361571}",
     "warning": "Coverage depends on upstream datasets; not all global matches or historical odds are included.",
     "global_football_matches_imported": "1296420",
     "global_football_duplicates_or_penalties_skipped": "7104",
     "global_football_invalid_rows": "5977",
-    "world_archive_imported": "53140",
+    "world_archive_imported": "56083",
     "saudi_matches_imported": "2785",
     "saudi_duplicates_skipped": "24",
     "basketball_parquet_imported": "43471",
