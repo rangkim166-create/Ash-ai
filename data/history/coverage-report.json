@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-24T11:45:51.767477+00:00",
+  "generated_at_utc": "2026-12-25T11:44:09.899253+00:00",
   "completeness": "best_effort_not_exhaustive",
   "summary": {
-    "total_matches": 1814821,
+    "total_matches": 1834914,
     "by_sport": [
       {
         "sport": "basketball",
@@ -10,14 +10,14 @@
       },
       {
         "sport": "football",
-        "matches": 1409779
+        "matches": 1429872
       },
       {
         "sport": "tennis",
         "matches": 361571
       }
     ],
-    "competition_groups": 10966,
+    "competition_groups": 10980,
     "reported_competitions": 500,
     "competition_counts_truncated": true
   },
@@ -58,7 +58,7 @@
           "algeria",
           "Algeria"
         ],
-        "matches_found": 9734
+        "matches_found": 9495
       },
       {
         "target": "Qatar Stars League",
@@ -80,9 +80,10 @@
         "target": "Tunisian Ligue 1",
         "detected": true,
         "matched_competitions": [
-          "tunisia"
+          "tunisia",
+          "Tunisia"
         ],
-        "matches_found": 7577
+        "matches_found": 8719
       }
     ],
     "popular_europe": [
@@ -880,6 +881,13 @@
     },
     {
       "sport": "football",
+      "competition": "Angola",
+      "matches": 4783,
+      "first_date": "Fri Apr 1",
+      "last_date": "Wed Sep 8"
+    },
+    {
+      "sport": "football",
       "competition": "zimbabwe",
       "matches": 4723,
       "first_date": "2006-03-25",
@@ -1082,6 +1090,13 @@
       "last_date": "2025-09-21"
     },
     {
+      "sport": "football",
+      "competition": "Ivory Coast",
+      "matches": 3827,
+      "first_date": "Fri Apr 1",
+      "last_date": "Wed Sep 7"
+    },
+    {
       "sport": "tennis",
       "competition": "Washington",
       "matches": 3730,
@@ -1194,13 +1209,6 @@
       "last_date": "2025-06-01"
     },
     {
-      "sport": "football",
-      "competition": "Algeria",
-      "matches": 3343,
-      "first_date": "Fri Apr 19",
-      "last_date": "Wed Sep 4 1974"
-    },
-    {
       "sport": "basketball",
       "competition": "Eurocup",
       "matches": 3320,
@@ -1255,6 +1263,13 @@
       "matches": 3129,
       "first_date": "2000-10-29",
       "last_date": "2025-07-12"
+    },
+    {
+      "sport": "football",
+      "competition": "Algeria",
+      "matches": 3104,
+      "first_date": "Fri Apr 19",
+      "last_date": "Wed Sep 4 1974"
     },
     {
       "sport": "football",
@@ -1747,6 +1762,13 @@
       "last_date": "2025-03-31"
     },
     {
+      "sport": "football",
+      "competition": "Guinea Bissau",
+      "matches": 1875,
+      "first_date": "Fri Apr 11",
+      "last_date": "Wed May 4"
+    },
+    {
       "sport": "tennis",
       "competition": "Beijing",
       "matches": 1868,
@@ -1922,6 +1944,13 @@
       "last_date": "20260209"
     },
     {
+      "sport": "football",
+      "competition": "Niger",
+      "matches": 1529,
+      "first_date": "Fri Apr 10",
+      "last_date": "Wed Oct 29"
+    },
+    {
       "sport": "tennis",
       "competition": "Estoril",
       "matches": 1497,
@@ -1983,6 +2012,13 @@
       "matches": 1440,
       "first_date": "19740501",
       "last_date": "20260223"
+    },
+    {
+      "sport": "football",
+      "competition": "Gabon",
+      "matches": 1434,
+      "first_date": "Fri Apr 10",
+      "last_date": "Wed Sep 3"
     },
     {
       "sport": "tennis",
@@ -2074,6 +2110,13 @@
       "matches": 1306,
       "first_date": "2010-05-17",
       "last_date": "2025-09-21"
+    },
+    {
+      "sport": "football",
+      "competition": "Dr Congo",
+      "matches": 1301,
+      "first_date": "Fri Apr 18",
+      "last_date": "Wed Sep 29"
     },
     {
       "sport": "tennis",
@@ -2202,6 +2245,13 @@
       "last_date": "20250609"
     },
     {
+      "sport": "football",
+      "competition": "Tunisia",
+      "matches": 1142,
+      "first_date": "Fri Dec 20",
+      "last_date": "Wed Sep 26"
+    },
+    {
       "sport": "tennis",
       "competition": "Montreal",
       "matches": 1140,
@@ -2322,6 +2372,13 @@
     },
     {
       "sport": "football",
+      "competition": "Congo",
+      "matches": 1019,
+      "first_date": "Fri Apr 12",
+      "last_date": "Wed Sep 7"
+    },
+    {
+      "sport": "football",
       "competition": "georgia — ddr",
       "matches": 1017,
       "first_date": "1936-09-07",
@@ -2403,6 +2460,13 @@
       "matches": 962,
       "first_date": "2010-02-20",
       "last_date": "2023-06-10"
+    },
+    {
+      "sport": "football",
+      "competition": "Botswana",
+      "matches": 960,
+      "first_date": "Fri Apr 10",
+      "last_date": "Wed Sep 17"
     },
     {
       "sport": "tennis",
@@ -2510,11 +2574,25 @@
       "last_date": "2025-05-28"
     },
     {
+      "sport": "football",
+      "competition": "Benin",
+      "matches": 866,
+      "first_date": "Fri Apr 10",
+      "last_date": "Wed Oct 8"
+    },
+    {
       "sport": "tennis",
       "competition": "Tashkent",
       "matches": 851,
       "first_date": "19691027",
       "last_date": "20190923"
+    },
+    {
+      "sport": "football",
+      "competition": "Eswatini",
+      "matches": 844,
+      "first_date": "Fri Apr 12",
+      "last_date": "Wed Oct 4"
     },
     {
       "sport": "football",
@@ -3525,6 +3603,13 @@
       "last_date": "20070730"
     },
     {
+      "sport": "football",
+      "competition": "Mauritania",
+      "matches": 422,
+      "first_date": "Fri Apr 10",
+      "last_date": "Wed Oct 23"
+    },
+    {
       "sport": "tennis",
       "competition": "Guaruja",
       "matches": 419,
@@ -3649,90 +3734,6 @@
       "matches": 390,
       "first_date": "2019-08-23",
       "last_date": "2020-08-20"
-    },
-    {
-      "sport": "football",
-      "competition": "kazakhstan — ddr",
-      "matches": 390,
-      "first_date": "1960-04-10",
-      "last_date": "1988-11-14"
-    },
-    {
-      "sport": "football",
-      "competition": "Italian Serie B 2020/21",
-      "matches": 388,
-      "first_date": "2020-09-25",
-      "last_date": "2021-05-27"
-    },
-    {
-      "sport": "football",
-      "competition": "Italian Serie B 2024/25",
-      "matches": 387,
-      "first_date": "2024-08-16",
-      "last_date": "2025-05-29"
-    },
-    {
-      "sport": "football",
-      "competition": "argentina — Copa Sud",
-      "matches": 387,
-      "first_date": "2003-08-06",
-      "last_date": "2025-09-17"
-    },
-    {
-      "sport": "tennis",
-      "competition": "Zagreb",
-      "matches": 387,
-      "first_date": "19950424",
-      "last_date": "20150202"
-    },
-    {
-      "sport": "tennis",
-      "competition": "Charlotte",
-      "matches": 385,
-      "first_date": "19680415",
-      "last_date": "19930412"
-    },
-    {
-      "sport": "tennis",
-      "competition": "Lugano",
-      "matches": 385,
-      "first_date": "19680610",
-      "last_date": "20190408"
-    },
-    {
-      "sport": "tennis",
-      "competition": "Mallorca",
-      "matches": 385,
-      "first_date": "19680102",
-      "last_date": "20250622"
-    },
-    {
-      "sport": "tennis",
-      "competition": "Sofia",
-      "matches": 385,
-      "first_date": "19700803",
-      "last_date": "20231106"
-    },
-    {
-      "sport": "tennis",
-      "competition": "Durban",
-      "matches": 384,
-      "first_date": "19680116",
-      "last_date": "19930329"
-    },
-    {
-      "sport": "tennis",
-      "competition": "Shenzhen",
-      "matches": 383,
-      "first_date": "20121231",
-      "last_date": "20200106"
-    },
-    {
-      "sport": "tennis",
-      "competition": "Forest Hills",
-      "matches": 381,
-      "first_date": "19850506",
-      "last_date": "20080818"
     }
   ],
   "match_counts_by_sport_and_year": [
@@ -4549,37 +4550,37 @@
     {
       "sport": "football",
       "year": "Fri ",
-      "matches": 5925
+      "matches": 7174
     },
     {
       "sport": "football",
       "year": "Mon ",
-      "matches": 1854
+      "matches": 2621
     },
     {
       "sport": "football",
       "year": "Sat ",
-      "matches": 15699
+      "matches": 22622
     },
     {
       "sport": "football",
       "year": "Sun ",
-      "matches": 14712
+      "matches": 21251
     },
     {
       "sport": "football",
       "year": "Thu ",
-      "matches": 2920
+      "matches": 4071
     },
     {
       "sport": "football",
       "year": "Tue ",
-      "matches": 2442
+      "matches": 3217
     },
     {
       "sport": "football",
       "year": "Wed ",
-      "matches": 6344
+      "matches": 9033
     },
     {
       "sport": "football",
@@ -4883,14 +4884,14 @@
     }
   ],
   "pipeline_metadata": {
-    "built_at_utc": "2026-12-24T11:44:32.776497+00:00",
+    "built_at_utc": "2026-12-25T11:42:20.024926+00:00",
     "total_matches": "416062",
     "counts_by_sport": "{\"football\": 54491, \"tennis\": 361571}",
     "warning": "Coverage depends on upstream datasets; not all global matches or historical odds are included.",
     "global_football_matches_imported": "1296420",
     "global_football_duplicates_or_penalties_skipped": "7104",
     "global_football_invalid_rows": "5977",
-    "world_archive_imported": "56083",
+    "world_archive_imported": "76176",
     "saudi_matches_imported": "2785",
     "saudi_duplicates_skipped": "24",
     "basketball_parquet_imported": "43471",
