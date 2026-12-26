@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-25T11:38:15Z",
+  "generated_at_utc": "2026-12-26T11:05:18Z",
   "coverage_note": "Best-effort public historical results, not every match ever played. Missing upstream seasons are expected. NBA source is team game logs; tennis mirror retains the original non-commercial CC BY-NC-SA terms. Results are not historical betting odds.",
   "sources": [
     {
@@ -3467,8 +3467,8 @@
     {
       "url": "https://raw.githubusercontent.com/shufinskiy/nba_data/main/datasets/nbastats_1996.tar.xz",
       "path": "data/history/raw/basketball/nbastats_1996.tar.xz",
-      "bytes": 7084828,
-      "status": "ok"
+      "status": "unavailable",
+      "error": "The read operation timed out"
     },
     {
       "url": "https://raw.githubusercontent.com/shufinskiy/nba_data/main/datasets/nbastats_po_1996.tar.xz",
@@ -3683,8 +3683,8 @@
     {
       "url": "https://raw.githubusercontent.com/shufinskiy/nba_data/main/datasets/nbastats_2014.tar.xz",
       "path": "data/history/raw/basketball/nbastats_2014.tar.xz",
-      "bytes": 8024656,
-      "status": "ok"
+      "status": "unavailable",
+      "error": "The read operation timed out"
     },
     {
       "url": "https://raw.githubusercontent.com/shufinskiy/nba_data/main/datasets/nbastats_po_2014.tar.xz",
@@ -3826,8 +3826,8 @@
     }
   ],
   "summary": {
-    "downloaded": 329,
-    "unavailable": 308,
-    "downloaded_bytes": 319935285
+    "downloaded": 327,
+    "unavailable": 310,
+    "downloaded_bytes": 304825801
   }
 }
